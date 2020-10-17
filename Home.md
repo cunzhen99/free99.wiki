@@ -4,9 +4,9 @@
 
 （2020/06/13 更新，网址有效）
 
-### 固定短网址1：https://git.io/free99
-
 ### 固定短网址2：https://is.gd/free999
+
+### 固定短网址1：https://git.io/free99
 
 #### （微信如打不开，请在浏览器打开）
 
@@ -29,9 +29,9 @@
 
 ### 请记住本網站短网址，注意是https：
 
-## 固定短网址1：https://git.io/free99
-
 ## 固定短网址2：https://is.gd/free999
+
+## 固定短网址1：https://git.io/free99
 
 ***
 
